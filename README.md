@@ -2,7 +2,7 @@
 
 Latest stable releases checked on 28/12/2026. A release marked **Fresh Release** was published within the last 7 days.
 
-| Software | Baseline | Latest | Release Date (DD/MM/YYYY) | Status | Notes/URL | Last checked (DD/MM/YYYY) |
+| Software | Baseline | Latest | Release Date (DD/MM/YYYY) | Status (New, Fresh Release, or Up to date) | Notes/URL | Last checked (DD/MM/YYYY) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7-Zip | 26.06.00.0 | 26.06 | 06/11/2026 | Up to date | https://www.7-zip.org/download.html | 28/12/2026 |
 | Arduino IDE | 2.3.4 | 2.3.11 | 12/11/2026 | New | https://github.com/arduino/arduino-ide/releases/tag/2.3.11 | 28/12/2026 |
